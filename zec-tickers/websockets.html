@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<!-- saved from url=(0068)https://ipfs.io/ipfs/QmNeKvZK4pd6GevYWUJqieyBMAhwynFBQaT9K6GKUnQCsK/ -->
+<html><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <link rel="stylesheet" href="./websockets_files/milligram.css">
+    <link rel="stylesheet" href="./websockets_files/custom.css">
+    
+    <script src="./websockets_files/qrcode.min.js"></script>
+    <script src="./websockets_files/clipboard.min.js"></script>
+</head>
+
+<body>
+        
+    <h1 style="text-align: center;">Zcat's CEX Live Prices</h1>
+        
+    <div class="container">
+        <div class="row">
+            <div class="column">
+                <div class="container">
+                    <div class="row row-center">
+                        <div class="column"><h2><a href="https://www.binance.com//">Binance</a></h2> </div>
+                        <div class="column">
+                            <span class="pln"></span>
+                                <a id="refresh-binance" class="button" href="https://ipfs.io/ipfs/QmNeKvZK4pd6GevYWUJqieyBMAhwynFBQaT9K6GKUnQCsK/#" style="display: none;"><span class="pln">Connect</span></a>
+                            <span class="pln"></span>
+                        </div>
+                    </div>
+                </div>                  
+                <table>
+                <thead>
+                    <tr>
+                    <th>Market</th>
+                    <th>Price</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr class="zec-background">
+                    <td><a href="https://www.binance.com/en/trade/ZEC_USDT?type=spot">ZEC/USDT</a></td>
+                    <td><span id="binance-zec-usdt" class="text-color-red">354.13</span> USDT</td>
+                    </tr>
+                    <tr class="zec-background">
+                    <td><a href="https://www.binance.com/en/trade/ZEC_BTC?type=spot">ZEC/BTC</a></td>
+                    <td><span id="binance-zec-btc" class="text-color-red">0.0046021</span> BTC</td>
+                    </tr>
+                    <tr class="xmr-background text-color-not-available">
+                    <td>XMR/USD</td>
+                    <td><span id="binance-xmr-usd"> NOT AVAILABLE </span></td>
+                    </tr>
+                    <tr class="xmr-background text-color-not-available">
+                    <td>XMR/EUR</td>
+                    <td><span id="binance-xmr-eur"> NOT AVAILABLE </span></td>
+                    </tr>    
+                    <tr class="btc-background"> 
+                    <td><a href="https://www.binance.com/en/trade/BTC_USDT?type=spot">BTC/USDT</a></td>
+                    <td><span id="binance-btc-usdt" class="text-color-red">76946.68</span> USDT</td>
+                    </tr>
+                    <tr class="btc-background">
+                    <td><a href="https://www.binance.com/en/trade/BTC_EUR?type=spot">BTC/EUR</a></td>
+                    <td><span id="binance-btc-eur" class="text-color-red">65653.09</span> EUR</td>
+                    </tr>
+                    <tr class="eth-background">
+                    <td><a href="https://www.binance.com/en/trade/ETH_USDT?type=spot">ETH/USDT</a></td>
+                    <td><span id="binance-eth-usdt">2292.78</span> USDT</td>
+                    </tr>  
+                    <tr class="eth-background">
+                    <td><a href="https://www.binance.com/en/trade/ETH_EUR?type=spot">ETH/EUR</a></td>
+                    <td><span id="binance-eth-eur">1955.91</span> EUR</td>
+                    </tr>      
+                </tbody>
+                </table>
+            </div>
+            <div class="column">
+                <div class="container">
+                    <div class="row row-center">
+                        <div class="column"><h2><a href="https://www.coinbase.com/">Coinbase</a></h2> </div>
+                        <div class="column">
+                            <span class="pln"></span>
+                                <a id="refresh-coinbase" class="button" href="https://ipfs.io/ipfs/QmNeKvZK4pd6GevYWUJqieyBMAhwynFBQaT9K6GKUnQCsK/#" style="display: none;"><span class="pln">Connect</span></a>
+                            <span class="pln"></span>
+                        </div>
+                    </div>
+                </div>  
+                <table>
+                <thead>
+                    <tr>
+                    <th>Market</th>
+                    <th>Price</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr class="zec-background">
+                    <td><a href="https://www.coinbase.com/advanced-trade/spot/ZEC-USD">ZEC/USD</a></td>
+                    <td><span id="coinbase-zec-usd" class="text-color-green">354.1</span> USD</td>
+                    </tr>
+                    <tr class="zec-background text-color-not-available">
+                    <td>ZEC/EUR</td>
+                    <td><span id="coinbase-zec-eur"> NOT AVAILABLE </span></td>
+                    </tr>
+                    <tr class="xmr-background text-color-not-available">
+                    <td>XMR/USD</td>
+                    <td><span id="coinbase-xmr-usd"> NOT AVAILABLE </span></td>
+                    </tr>
+                    <tr class="xmr-background text-color-not-available">
+                    <td>XMR/EUR</td>
+                    <td><span id="coinbase-xmr-eur"> NOT AVAILABLE </span></td>
+                    </tr>    
+                    <tr class="btc-background"> 
+                    <td><a href="https://www.coinbase.com/advanced-trade/spot/BTC-USD">BTC/USD</a></td>
+                    <td><span id="coinbase-btc-usd">76951</span> USD</td>
+                    </tr>
+                    <tr class="btc-background">
+                    <td><a href="https://www.coinbase.com/advanced-trade/spot/BTC-EUR">BTC/EUR</a></td>
+                    <td><span id="coinbase-btc-eur">65652.28</span> EUR</td>
+                    </tr>
+                    <tr class="eth-background">
+                    <td><a href="https://www.coinbase.com/advanced-trade/spot/ETH-USD">ETH/USD</a></td>
+                    <td><span id="coinbase-eth-usd">2292.72</span> USD</td>
+                    </tr>  
+                    <tr class="eth-background">
+                    <td><a href="https://www.coinbase.com/advanced-trade/spot/ETH-EUR">ETH/EUR</a></td>
+                    <td><span id="coinbase-eth-eur">1956.26</span> EUR</td>
+                    </tr>      
+                </tbody>
+                </table>
+            </div>     
+            <div class="column">
+                <div class="container">
+                    <div class="row row-center">
+                        <div class="column"><h2><a href="https://www.kraken.com/">Kraken</a></h2> </div>
+                        <div class="column">
+                            <span class="pln"></span>
+                                <a id="refresh-kraken" class="button" href="https://ipfs.io/ipfs/QmNeKvZK4pd6GevYWUJqieyBMAhwynFBQaT9K6GKUnQCsK/#" style="display: none;"><span class="pln">Connect</span></a>
+                            <span class="pln"></span>
+                        </div>
+                    </div>
+                </div>    
+                <table>
+                <thead>
+                    <tr>
+                    <th>Market</th>
+                    <th>Price</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr class="zec-background">
+                    <td><a href="https://pro.kraken.com/app/trade/zec-usd">ZEC/USD</a></td>
+                    <td><span id="kraken-zec-usd" class="text-color-red">354.28</span> USDT</td>
+                    </tr>
+                    <tr class="zec-background">
+                    <td><a href="https://pro.kraken.com/app/trade/zec-usd">ZEC/BTC</a></td>
+                    <td><span id="kraken-zec-btc"> - </span> BTC</td>
+                    </tr>
+                    <tr class="xmr-background">
+                    <td><a href="https://pro.kraken.com/app/trade/xmr-usd">XMR/USD</a></td>
+                    <td><span id="kraken-xmr-usd" class="text-color-red">381.31</span> USD</td>
+                    </tr>
+                    <tr class="xmr-background">
+                    <td><a href="https://pro.kraken.com/app/trade/xmr-eur">XMR/EUR</a></td>
+                    <td><span id="kraken-xmr-eur">326.56</span> EUR</td>
+                    </tr>    
+                    <tr class="btc-background"> 
+                    <td><a href="https://pro.kraken.com/app/trade/btc-usd">BTC/USD</a></td>
+                    <td><span id="kraken-btc-usd">76951.3</span> USD</td>
+                    </tr>
+                    <tr class="btc-background">
+                    <td><a href="https://pro.kraken.com/app/trade/btc-eur">BTC/EUR</a></td>
+                    <td><span id="kraken-btc-eur">65654.6</span> EUR</td>
+                    </tr>
+                    <tr class="eth-background">
+                    <td><a href="https://pro.kraken.com/app/trade/eth-usd">ETH/USD</a></td>
+                    <td><span id="kraken-eth-usd" class="text-color-green">2292.73</span> USD</td>
+                    </tr>  
+                    <tr class="eth-background">
+                    <td><a href="https://pro.kraken.com/app/trade/eth-eur">ETH/EUR</a></td>
+                    <td><span id="kraken-eth-eur" class="text-color-red">1955.86</span> EUR</td>
+                    </tr>      
+                </tbody>
+                </table>
+            </div>       
+        </div>    
+        <div class="row">
+            <div class="column">
+                <div class="container">
+                    <div class="row row-center">
+                        <div class="column"><h2><a href="https://www.bitfinex.com/">Bitfinex</a></h2> </div>
+                        <div class="column">
+                            <span class="pln"></span>
+                                <a id="refresh-bitfinex" class="button" href="https://ipfs.io/ipfs/QmNeKvZK4pd6GevYWUJqieyBMAhwynFBQaT9K6GKUnQCsK/#" style="display: none;"><span class="pln">Connect</span></a>
+                            <span class="pln"></span>
+                        </div>
+                    </div>
+                </div>   
+                <table>
+                <thead>
+                    <tr>
+                    <th>Market</th>
+                    <th>Price</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr class="zec-background">
+                    <td><a href="https://trading.bitfinex.com/t/ZEC:USD?type=exchange">ZEC/USD</a></td>
+                    <td><span id="bitfinex-zec-usd">354.78</span> USD</td>
+                    </tr>
+                    <tr class="zec-background">
+                    <td><a href="https://trading.bitfinex.com/t/ZEC:BTC?type=exchange">ZEC/BTC</a></td>
+                    <td><span id="bitfinex-zec-btc"> - </span> BTC</td>
+                    </tr>
+                    <tr class="xmr-background">
+                    <td><a href="https://trading.bitfinex.com/t/XMR:USD?type=exchange">XMR/USD</a></td>
+                    <td><span id="bitfinex-xmr-usd">381.83</span> USD</td>
+                    </tr>
+                    <tr class="xmr-background">
+                    <td><a href="https://trading.bitfinex.com/t/XMR:BTC?type=exchange">XMR/BTC</a></td>
+                    <td><span id="bitfinex-xmr-btc"> - </span> BTC</td>
+                    </tr>    
+                    <tr class="btc-background"> 
+                    <td><a href="https://trading.bitfinex.com/t/BTC:USD?type=exchange">BTC/USD</a></td>
+                    <td><span id="bitfinex-btc-usd" class="text-color-green">76982</span> USD</td>
+                    </tr>
+                    <tr class="btc-background">
+                    <td><a href="https://trading.bitfinex.com/t/BTC:EUR?type=exchange">BTC/EUR</a></td>
+                    <td><span id="bitfinex-btc-eur">65674</span> EUR</td>
+                    </tr>
+                    <tr class="eth-background">
+                    <td><a href="https://trading.bitfinex.com/t/ETH:USD?type=exchange">ETH/USD</a></td>
+                    <td><span id="bitfinex-eth-usd" class="text-color-green">2293.9</span> USD</td>
+                    </tr>  
+                    <tr class="eth-background">
+                    <td><a href="https://trading.bitfinex.com/t/ETH:EUR?type=exchange">ETH/EUR</a></td>
+                    <td><span id="bitfinex-eth-eur">1956.2</span> EUR</td>
+                    </tr>      
+                </tbody>
+                </table>
+            </div>
+
+            <div class="column">
+                <div class="container">
+                    <div class="row row-center">
+                        <div class="column"><h2><a href="https://www.kucoin.com/">KuCoin</a></h2> </div>
+                        <div class="column">
+                            <span class="pln"></span>
+                                <a id="refresh-kucoin" class="button" href="https://ipfs.io/ipfs/QmNeKvZK4pd6GevYWUJqieyBMAhwynFBQaT9K6GKUnQCsK/#" style=""><span class="pln">Connect</span></a>
+                            <span class="pln"></span>
+                        </div>
+                    </div>
+                </div>      
+                <table>
+                <thead>
+                    <tr>
+                    <th>Market</th>
+                    <th>Price</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr class="zec-background">
+                    <td><a href="https://www.kucoin.com/trade/ZEC-USDT">ZEC/USDT</a></td>
+                    <td><span id="kucoin-zec-usdt"> - </span> USDT</td>
+                    </tr>
+                    <tr class="zec-background">
+                    <td><a href="https://www.kucoin.com/trade/ZEC-BTC">ZEC/BTC</a></td>
+                    <td><span id="kucoin-zec-btc"> - </span> BTC</td>
+                    </tr>
+                    <tr class="xmr-background">
+                    <td><a href="https://www.kucoin.com/trade/XMR-USDT">XMR/USDT</a></td>
+                    <td><span id="kucoin-xmr-usdt"> - </span> USDT</td>
+                    </tr>
+                    <tr class="xmr-background">
+                    <td><a href="https://www.kucoin.com/trade/XMR-BTC">XMR/BTC</a></td>
+                    <td><span id="kucoin-xmr-btc"> - </span> BTC</td>
+                    </tr>    
+                    <tr class="btc-background"> 
+                    <td><a href="https://www.kucoin.com/trade/BTC-USDT">BTC/USDT</a></td>
+                    <td><span id="kucoin-btc-usdt"> - </span> USDT</td>
+                    </tr>
+                    <tr class="btc-background">
+                    <td><a href="https://www.kucoin.com/trade/BTC-EUR">BTC/EUR</a></td>
+                    <td><span id="kucoin-btc-eur"> - </span> EUR</td>
+                    </tr>
+                    <tr class="eth-background">
+                    <td><a href="https://www.kucoin.com/trade/ETH-USDT">ETH/USDT</a></td>
+                    <td><span id="kucoin-eth-usdt"> - </span> USDT</td>
+                    </tr>  
+                    <tr class="eth-background">
+                    <td><a href="https://www.kucoin.com/trade/ETH-EUR">ETH/EUR</a></td>
+                    <td><span id="kucoin-eth-eur"> - </span> EUR</td>
+                    </tr>      
+                </tbody>
+                </table>
+            </div>
+
+            <div class="column">
+                <div class="container">
+                    <div class="row row-center">
+                        <div class="column"><h2><a href="https://gemini.com/">Gemini</a></h2> </div>
+                        <div class="column">
+                            <span class="pln"></span>
+                                <a id="refresh-gemini" class="button" href="https://ipfs.io/ipfs/QmNeKvZK4pd6GevYWUJqieyBMAhwynFBQaT9K6GKUnQCsK/#" style="display: none;"><span class="pln">Connect</span></a>
+                            <span class="pln"></span>
+                        </div>
+                    </div>
+                </div>  
+                <table>
+                <thead>
+                    <tr>
+                    <th>Market</th>
+                    <th>Price</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr class="zec-background">
+                    <td><a href="https://www.gemini.com/prices/zcash">ZEC/USD</a></td>
+                    <td><span id="gemini-zec-usd"> - </span> USD</td>
+                    </tr>
+                    <tr class="zec-background text-color-not-available">
+                    <td>ZEC/EUR</td>
+                    <td><span id="gemini-zec-eur"> NOT AVAILABLE </span></td>
+                    </tr>
+                    <tr class="xmr-background text-color-not-available">
+                    <td>XMR/USD</td>
+                    <td><span id="gemini-xmr-usd"> NOT AVAILABLE </span></td>
+                    </tr>
+                    <tr class="xmr-background text-color-not-available">
+                    <td>XMR/EUR</td>
+                    <td><span id="gemini-xmr-eur"> NOT AVAILABLE </span></td>
+                    </tr>    
+                    <tr class="btc-background"> 
+                    <td><a href="https://www.gemini.com/prices/bitcoin">BTC/USD</a></td>
+                    <td><span id="gemini-btc-usd">76949.65</span> USD</td>
+                    </tr>
+                    <tr class="btc-background text-color-not-available">
+                    <td>BTC/EUR</td>
+                    <td><span id="gemini-btc-eur"> NOT AVAILABLE </span></td>
+                    </tr>
+                    <tr class="eth-background">
+                    <td><a href="https://www.gemini.com/prices/ether">ETH/USD</a></td>
+                    <td><span id="gemini-eth-usd"> - </span> USD</td>
+                    </tr>  
+                    <tr class="eth-background text-color-not-available">
+                    <td>ETH/EUR</td>
+                    <td><span id="gemini-eth-eur"> NOT AVAILABLE </span></td>
+                    </tr>      
+                </tbody>
+                </table>
+            </div>
+        </div>
+
+        <div class="row row-center">
+            Contact:
+        </div>
+        <div class="row row-center">
+            <h3 class="column" style="text-align: center;">
+                <a href="https://primal.net/p/nprofile1qqspdlfx7qq9fanp28rt67f9ahh5zkrpqwh3n4z9lylkda0zfv6yy7syn5y7s">Nostr</a>   
+            </h3>
+            <h3 class="column" style="text-align: center;">
+                <a href="https://bsky.app/profile/zcat-app.bsky.social">BlueSky</a>   
+            </h3>
+            <h3 class="column" style="text-align: center;">
+                <a href="https://x.com/zCat_App">Twitter</a>  
+            </h3>
+        </div>
+
+        <div class="row row-center">
+            Donation:
+        </div>
+        <div class="row row-center">
+            <p class="column" style="text-align: center; overflow-wrap: break-word">
+                <a id="a-zec-copy" href="https://ipfs.io/ipfs/QmNeKvZK4pd6GevYWUJqieyBMAhwynFBQaT9K6GKUnQCsK/#" data-clipboard-target="#zec-addr">
+                    <b>u1r7hwfnv29y7ff8egyrx60erm20gfv0stapa48dnj6zwv6sk0a9zcpre5kz9vkyqxgz4d0v48dney6drkc8pqq6s8fntexmw2jpyd570wjyduwpsn6ckazqgq90ycurj6en98ngp04xnsg8kdm53uxqqvj0gr087ts7wu9e5c9g0edfxr</b>
+                </a>
+                <input id="zec-addr" type="hidden" value="u1r7hwfnv29y7ff8egyrx60erm20gfv0stapa48dnj6zwv6sk0a9zcpre5kz9vkyqxgz4d0v48dney6drkc8pqq6s8fntexmw2jpyd570wjyduwpsn6ckazqgq90ycurj6en98ngp04xnsg8kdm53uxqqvj0gr087ts7wu9e5c9g0edfxr">
+            </p>
+        </div>
+        <div style="text-align: center;">
+            <div id="zec-qrcode" align="center"></div>
+            <h3><a id="a-zec-qr" href="https://ipfs.io/ipfs/QmNeKvZK4pd6GevYWUJqieyBMAhwynFBQaT9K6GKUnQCsK/#">QR - code</a></h3>
+            <br>
+        </div>
+    </div>
+
+           
+
+<script src="./websockets_files/binance.js"></script>
+<script src="./websockets_files/kraken.js"></script>
+<script src="./websockets_files/bitfinex.js"></script>
+<script src="./websockets_files/gemini.js"></script>
+<script src="./websockets_files/coinbase.js"></script>
+<script src="./websockets_files/kucoin.js"></script>
+<script>
+    var clipboard = new ClipboardJS('#a-zec-copy');
+
+    clipboard.on('success', function (e) {
+        e.clearSelection();
+        alert('ZEC Address was sucessfully copied to the clipboard!'); 
+        e.clearSelection();
+    });
+
+    clipboard.on('error', function (e) {
+        //empty
+    });
+
+</script>
+<script>
+    var zecShow = false;
+    var zecQR;
+    document.getElementById('a-zec-qr').addEventListener('click', () => {
+        if (zecShow === false) {
+            zecQR = new QRCode(document.getElementById("zec-qrcode"), {
+                text: "u1r7hwfnv29y7ff8egyrx60erm20gfv0stapa48dnj6zwv6sk0a9zcpre5kz9vkyqxgz4d0v48dney6drkc8pqq6s8fntexmw2jpyd570wjyduwpsn6ckazqgq90ycurj6en98ngp04xnsg8kdm53uxqqvj0gr087ts7wu9e5c9g0edfxr",
+                width: 500,
+                height: 500,
+                colorDark: "#000000",
+                colorLight: "#ffffff",
+                correctLevel: QRCode.CorrectLevel.H
+            });
+        }
+        else {
+            zecQR.clear();
+            document.getElementById('zec-qrcode').innerHTML="";
+        }
+        zecShow = !zecShow;
+    });
+
+    document.getElementById('zec-qrcode').addEventListener('click', () => {
+        document.getElementById('zec-qrcode').innerHTML=""; 
+        zecShow = false;
+    });
+</script>
+
+
+
+<protonpass-root-9c58 data-protonpass-role="root" data-protonpass-theme="os"><template shadowrootmode="closed"></template></protonpass-root-9c58></body></html>
